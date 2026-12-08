@@ -18,7 +18,7 @@
     },
   ],
   "vars": {
-    "APP_ORIGIN": "https://pulse-crm.kfairley9999.workers.dev",
+    "APP_ORIGIN": "https://pulse-crm.bcox-5a9.workers.dev",
     "SESSION_TTL_DAYS": "7",
     "AUTH_PEPPER_ID": "pulse-owner-v1",
   },
