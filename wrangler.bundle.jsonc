@@ -13,7 +13,7 @@
     {
       "binding": "DB",
       "database_name": "pulse-crm",
-      "database_id": "7b391a6a-415e-4ad9-ae5d-eeaff7b3ded3",
+      "database_id": "b497bb38-581f-47eb-89f6-425d8418fe7d",
       "migrations_dir": "migrations",
     },
   ],
