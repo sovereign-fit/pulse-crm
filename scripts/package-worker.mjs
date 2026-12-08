@@ -21,7 +21,7 @@ const packageDir = path.join(root, "deploy", "cloudflare-upload");
 const artifactDir = process.env.PULSE_ARTIFACT_DIR || path.join(root, ".wrangler", "worker-package-artifacts");
 const origin = "https://pulse-crm.kfairley9999.workers.dev";
 const accountId = "f0d8472cc77b71cb083b6b9824e909c3";
-const databaseId = "7b391a6a-415e-4ad9-ae5d-eeaff7b3ded3";
+const databaseId = "b497bb38-581f-47eb-89f6-425d8418fe7d";
 const testPepper = "TF9URVNUX09OTFlfQUFBQUFBQUFBQUFBQUFBQUFBQUE";
 
 const metadata = {
